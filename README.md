@@ -120,6 +120,7 @@ Read the input image in color mode.
 - 45° rotated image is displayed  
 - 90° rotated image is displayed  
 
+![alt text](image-5.png)
 
 ---
 
